@@ -1,0 +1,36 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RFID_EXE", "RFID_EXE.csproj", "{57603787-72EF-6B23-7CA6-7A23F14A39A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RFID.Core", "RFID.Core\RFID.Core.csproj", "{A2CBACED-70AF-4FD4-BF0F-6FD4D5FA7296}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RFID.Avalonia", "RFID.Avalonia\RFID.Avalonia.csproj", "{C39727BA-8393-4276-A950-96D3142F44A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57603787-72EF-6B23-7CA6-7A23F14A39A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57603787-72EF-6B23-7CA6-7A23F14A39A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57603787-72EF-6B23-7CA6-7A23F14A39A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57603787-72EF-6B23-7CA6-7A23F14A39A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2CBACED-70AF-4FD4-BF0F-6FD4D5FA7296}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2CBACED-70AF-4FD4-BF0F-6FD4D5FA7296}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2CBACED-70AF-4FD4-BF0F-6FD4D5FA7296}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2CBACED-70AF-4FD4-BF0F-6FD4D5FA7296}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C39727BA-8393-4276-A950-96D3142F44A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C39727BA-8393-4276-A950-96D3142F44A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C39727BA-8393-4276-A950-96D3142F44A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C39727BA-8393-4276-A950-96D3142F44A0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAD96D71-3630-4077-8927-2AAD0AC7670E}
+	EndGlobalSection
+EndGlobal
